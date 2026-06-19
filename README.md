@@ -8,8 +8,6 @@
 - 🎓 Estudiante de **Ingeniería de Sistemas e Informática** en la **UTP** (6to ciclo)
 - 💻 Full Stack Developer
 - 🏨 Actualmente desarrollando un **Sistema de Reserva de Hotel** con Spring Boot + PostgreSQL
-- 🎮 También desarrollo un juego en **Roblox** usando Lua/Luau
-- ⚽ Me apasiona el análisis de probabilidades en partidos de fútbol
 ## 🛠️ Tech Stack
  
 <p align="left">
